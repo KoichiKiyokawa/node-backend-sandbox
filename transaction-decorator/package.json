@@ -23,5 +23,6 @@
   "dependencies": {
     "@prisma/client": "4.9.0",
     "reflect-metadata": "^0.1.13"
-  }
+  },
+  "packageManager": "pnpm@9.15.9"
 }
