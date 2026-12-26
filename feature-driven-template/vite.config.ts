@@ -27,7 +27,7 @@ export default defineConfig({
     globals: true,
     globalSetup: "./test/setup.ts",
     coverage: {
-      provider: "c8",
+      provider: "v8",
     },
   },
 });
