@@ -1,5 +1,5 @@
 import { Args, Parent, Query, ResolveField, Resolver } from '@nestjs/graphql';
-import { Post } from 'src/post/post.model';
+import { Post } from '../post/post.model';
 import { User } from './user.model';
 import { UserService } from './user.service';
 
