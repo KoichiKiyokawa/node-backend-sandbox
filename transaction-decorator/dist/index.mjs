@@ -1,4 +1,5 @@
 import { PrismaClient } from '@prisma/client';
+import 'reflect-metadata';
 
 class BaseRepository {
   constructor(prisma) {
@@ -16,7 +17,7 @@ class UserRepository extends BaseRepository {
   }
   softDelete(id) {
     return this.db.user.update({
-      data: { withdrawedAt: new Date() },
+      data: { withdrawedAt: /* @__PURE__ */ new Date() },
       where: { id }
     });
   }
