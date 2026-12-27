@@ -6,8 +6,8 @@ settings:
 
 devDependencies:
   '@asteasolutions/zod-to-openapi':
-    specifier: 5.5.0
-    version: 5.5.0(zod@3.25.76)
+    specifier: 9.3.0
+    version: 9.3.0(zod@3.25.76)
   '@types/node':
     specifier: 20.19.43
     version: 20.19.43
@@ -35,10 +35,10 @@ devDependencies:
 
 packages:
 
-  /@asteasolutions/zod-to-openapi@5.5.0(zod@3.25.76):
-    resolution: {integrity: sha512-d5HwrvM6dOKr3XdeF+DmashGvfEc+1oiEfbscugsiwSTrFtuMa7ETpW9sTNnVgn+hJaz+PRxPQUYD7q9/5dUig==}
+  /@asteasolutions/zod-to-openapi@9.3.0(zod@3.25.76):
+    resolution: {integrity: sha512-QjzeCHSiA2BXFtm/bO0260E+Pq/TaeyAm/fHBcE+tmrvRDjTjcGx5mWr62AJk/LMmfVKA9IahjzDTplRpUWZFA==}
     peerDependencies:
-      zod: ^3.20.2
+      zod: ^4.0.0
     dependencies:
       openapi3-ts: 4.6.2
       zod: 3.25.76
