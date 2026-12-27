@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@apollo/server": "^5.0.0",
-    "@as-integrations/express5": "^1.1.2",
+    "@as-integrations/express5": "^2.0.0",
     "@auth/core": "^0.41.3",
     "@auth/drizzle-adapter": "^1.11.3",
     "@nestjs/apollo": "^14.2.1",
