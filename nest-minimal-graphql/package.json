@@ -14,7 +14,7 @@
     "test:e2e": "pnpm build && vp test run .e2e.test.ts"
   },
   "dependencies": {
-    "@apollo/server": "^5.0.0",
+    "@apollo/server": "^6.0.0",
     "@as-integrations/express5": "^1.1.2",
     "@auth/core": "^0.41.3",
     "@auth/drizzle-adapter": "^1.11.3",
