@@ -2,7 +2,7 @@ lockfileVersion: 5.4
 
 specifiers:
   '@types/node': 18.19.130
-  '@types/react': 18.3.31
+  '@types/react': 18.3.33
   '@types/react-dom': 18.3.7
   hono: ^3.0.0
   next: 13.5.11
@@ -11,15 +11,15 @@ specifiers:
   typescript: 4.9.5
 
 dependencies:
-  hono: 3.0.0
+  hono: 3.12.12
   next: 13.5.11_nnrd3gsncyragczmpvfhocinkq
   react: 18.3.1
   react-dom: 18.3.1_react@18.3.1
 
 devDependencies:
   '@types/node': 18.19.130
-  '@types/react': 18.3.31
-  '@types/react-dom': 18.3.7_@types+react@18.3.31
+  '@types/react': 18.3.33
+  '@types/react-dom': 18.3.7_@types+react@18.3.33
   typescript: 4.9.5
 
 packages:
@@ -125,16 +125,16 @@ packages:
     resolution: {integrity: sha512-JCB8C6SnDoQf0cNycqd/35A7MjcnK+ZTqE7judS6o7utxUCg6imJg3QK2qzHKszlTjcj2cn+NwMB2i96ubpj7w==}
     dev: true
 
-  /@types/react-dom/18.3.7_@types+react@18.3.31:
+  /@types/react-dom/18.3.7_@types+react@18.3.33:
     resolution: {integrity: sha512-MEe3UeoENYVFXzoXEWsvcpg6ZvlrFNlOQ7EOsvhI3CfAXwzPfO8Qwuxd40nepsYKqyyVQnTdEfv68q91yLcKrQ==}
     peerDependencies:
       '@types/react': ^18.0.0
     dependencies:
-      '@types/react': 18.3.31
+      '@types/react': 18.3.33
     dev: true
 
-  /@types/react/18.3.31:
-    resolution: {integrity: sha512-vfEqpXTvwT91yhmwdfouStN2hSKwTvyRs8qpLfADyrq/kxDw0hZM7Wk9Ug1FELj8hIby+S/+kQCSRFF32nv2Qw==}
+  /@types/react/18.3.33:
+    resolution: {integrity: sha512-+Ytb0uX6HEePdv//VP1wwFa2HmJQRJ3avEI6afVUcnpgBDPw25+7nFJMov3sVDqBigSPz+RaPRNrAqYKeAFXDw==}
     dependencies:
       '@types/prop-types': 15.7.5
       csstype: 3.2.4
@@ -167,8 +167,8 @@ packages:
     resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==}
     dev: false
 
-  /hono/3.0.0:
-    resolution: {integrity: sha512-OBWEvcRydCOLdOiazqOmKy8PXciR8uIyUM9HpmXot7UmwNBGOdEJvTrVRIgjV603w+go6cTXBOvFiQClSABT6Q==}
+  /hono/3.12.12:
+    resolution: {integrity: sha512-5IAMJOXfpA5nT+K0MNjClchzz0IhBHs2Szl7WFAhrFOsbtQsYmNynFyJRg/a3IPsmCfxcrf8txUGiNShXpK5Rg==}
     engines: {node: '>=16.0.0'}
     dev: false
 
